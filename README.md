@@ -34,7 +34,7 @@ The dataset contains recruitment-related attributes such as candidate qualificat
 6. Evaluated model performance  
 
 ## 📈 Model Performance
-- Achieved an accuracy of **XX%** using Gradient Boosting Classifier  
+- Achieved an accuracy of **83%** using Gradient Boosting Classifier  
 - Evaluated using standard classification metrics  
 
 ## 📊 Key Insights
